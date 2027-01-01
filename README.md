@@ -77,3 +77,25 @@ The current project is a basic rule-based AI Agent prototype. It does not yet im
 - Validate user inputs.
 - Require human approval for sensitive actions.
 - Handle errors safely.
+
+## Program 5 – Gemini AI Agent with Tool Calling
+
+**File:** `program5_gemini_ai_agent.py`
+
+### Features
+- Gemini API integration.
+- Calculator tool calling.
+- Agent memory storage.
+- Information retrieval.
+- AI-generated responses.
+
+### Expected Output
+
+```text
+AI Agent Response:
+25 + 15 = 40
+```
+
+### Final Project Outcome
+
+Successfully developed a basic Gemini-powered AI Agent using Python, external API integration, function calling, and memory management.
