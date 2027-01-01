@@ -1,39 +1,47 @@
-# Codomax Internship – Module 05
+# Codomax Generative AI Internship – Module 05
 
 ## AI Agents, Tools & Automation
 
-### Project Description
-This project demonstrates the basic concepts of AI Agents, Function Calling, Tool Calling, API integration, Memory and State Management using Python.
+### Project Overview
+This project demonstrates the fundamentals of AI Agents, Function Calling, Tool Calling, API integration, Memory and State Management using Python.
 
-### Objectives
+## Objectives
 - Understand AI Agents and Chatbots.
-- Learn Function Calling and Tool Calling.
-- Understand API integration.
-- Implement basic Agent Memory.
-- Build a simple AI Agent.
+- Learn Function Calling.
+- Understand Tool Calling and API integration.
+- Implement Agent Memory.
+- Develop a simple AI Agent.
 
-### Programs Completed
+## Programs Implemented
 
-**Program 1 – Basic Function Calling**
-- Implemented addition and subtraction functions.
+### Program 1 – Basic Function Calling
+Implemented addition and subtraction using Python functions.
 
-**Program 2 – Tool Calling with API**
-- Used Python Requests to retrieve weather information through an external API.
+File: `program1_function_calling.py`
 
-**Program 3 – Agent Memory**
-- Implemented memory storage and information retrieval using a Python dictionary.
+### Program 2 – API Tool Calling
+Connected Python to an external weather API using the Requests library.
 
-**Program 4 – Simple AI Agent**
-- Combined calculator functionality, memory and rule-based decision-making.
+File: `program2_api_tool_calling.py`
 
-### Technologies Used
+### Program 3 – Agent Memory
+Implemented memory storage and information retrieval using a Python dictionary.
+
+File: `program3_agent_memory.py`
+
+### Program 4 – Simple AI Agent
+Combined calculator functionality, memory and rule-based decision-making.
+
+File: `program4_ai_agent.py`
+
+## Technologies Used
 - Python
 - Google Colab
 - GitHub
 - Requests Library
 - Weather API
 
-### Expected Output
+## Expected Output
 
 ```text
 Addition Result: 30
@@ -41,12 +49,17 @@ Your name has been saved.
 Your name is Tharun
 ```
 
-### Learning Outcome
-Learned the fundamentals of AI Agents, tools, API integration, memory and basic automation.
+## Learning Outcomes
+- Learned basic AI Agent concepts.
+- Practised function and tool calling.
+- Understood API integration.
+- Implemented basic memory and state management.
+- Built a simple rule-based AI Agent.
 
-### Note
-The current implementation is a basic rule-based AI Agent prototype. Advanced LLM-based tool calling and autonomous workflows are future extensions.
+## Project Limitation
+The current project is a basic rule-based AI Agent prototype. It does not yet implement autonomous LLM-based tool calling.
 
-### Internship
-Codomax – Generative AI Internship
-Module 05 – AI Agents, Tools & Automation
+## Internship Details
+**Organization:** Codomax  
+**Program:** Generative AI Internship  
+**Module:** 05 – AI Agents, Tools & Automation
