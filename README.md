@@ -63,3 +63,17 @@ The current project is a basic rule-based AI Agent prototype. It does not yet im
 **Organization:** Codomax  
 **Program:** Generative AI Internship  
 **Module:** 05 – AI Agents, Tools & Automation
+
+## AI Agent Frameworks
+
+- LangChain: Connects LLMs with tools and data.
+- LangGraph: Supports stateful agent workflows.
+- AutoGen: Supports multi-agent collaboration.
+
+## AI Agent Safety
+
+- Protect user information.
+- Keep API keys private.
+- Validate user inputs.
+- Require human approval for sensitive actions.
+- Handle errors safely.
